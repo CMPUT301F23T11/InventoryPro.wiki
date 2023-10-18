@@ -31,7 +31,7 @@
 * Given a barcode, find the associated item if it exists
 * Calculates the total value of all items in the list
 * Given a tag, finds all the items that are associated to the tag
-* Given a range of selected items (list of indexes) and an list of Tags, apply the text to the items.
+* Given a range of selected items (list of indexes) and an list of Tags, apply the tags to the items.
 
 ### Collaborators
 * Item
