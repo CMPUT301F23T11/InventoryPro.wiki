@@ -18,6 +18,7 @@
 * ScanFragment
 * TagList
 * Tag
+* AddTags
 
 
 ## ItemList
@@ -38,7 +39,41 @@
 * FilterFragment
 * ScanFragment
 * Tag
+* AddTags
+
+## AddItemFragment
+
+### Responsibilities
+* Takes user input for name, value, date, make, model, description and comment of a particular item.
+* Takes image as an input as well.
+* Allows user to select tags and associate them to the particular item.
+* Automatically gets the serial number after scanning the barcode
+* Validates input for name, value and date.
+* Allows user to edit the information of an existing item.
+* Updates changes made to the database
+
+### Collaborators
+* Item
+* ItemList
 * TagList
+* AddTags
+* ScanFragment
+* DatabaseManager
+
+## ViewItemFragment
+
+### Responsibilities
+* Displays name, image, value, date, make, model, description and comment of a particular item.
+* Allows user to view tags associated to the item when clicked on the tag button.
+* Redirects to the AddItemFragment when clicked on the edit button.
+
+### Collaborators
+* AddItemFragment
+* Item
+* TagList
+* AddTags
+* DatabaseManager
+
 
 # TAGS
 
@@ -46,16 +81,79 @@
 
 ### Responsibilities
 * Knows the name of the particular tag
-* Maintains a list of items that are associated to the particular tag
 * Calling the database manager to update
 
 ### Collaborators
 * TagList
 * ItemList
 * AddTagFragment
-* Database Manager
+* DatabaseManager
 
 ## TagList
 
 ### Responsibilities
-* Calling the database manager 
+* Calling the database manager to add/edit tags
+* Calling the database manager to delete tags.
+
+### Collaborators
+* Tag
+* DatabaseManager
+* Item
+
+## AddTags
+
+### Responsibilities
+* Extends TagList Class
+* Calling the database manager to add tags
+* Calling the database manager to delete a particular tag from all the items' TagLists.
+
+### Collaborators
+* TagList
+* ItemList
+* Tag
+* DatabaseManager
+
+# SCANNING
+
+## ScanFragment
+
+### Responsibilities
+* Detects a barcode
+* Converts the detected barcode into the serial number.
+
+### Collaborators
+* AddItemFragment
+* ItemList
+* Item
+
+# SORTING/FILTERING
+
+## SortFragment
+
+### Responsibilities
+* Sorts item list by Date in ascending/descending order
+* Sorts item list by Make in ascending/descending order
+* Sorts item list by Value in ascending/descending order
+* Sorts item list by Description in ascending/descending order
+* Sorts item list by Tag in ascending/descending order
+* Select whether they want to sort the items in ascending or descending order
+
+### Collaborators
+* ItemList
+* AddTags
+* Item
+
+## FilterFragment
+
+### Responsibilities
+* Filters item list by Date
+* Filters item list by Make
+* Filters item list by Value
+* Filters item list by keywords for Description
+* Filters item list by Tags
+
+### Collaborators
+* ItemList
+* AddTags
+* Item
+
