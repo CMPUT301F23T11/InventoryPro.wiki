@@ -75,6 +75,17 @@
 * AddTags
 * DatabaseManager
 
+## MultiselectFragment
+
+### Responsibilities
+* Keep track of the subset of items from the item list which the user has selected.
+* Allows deletion of a selection of items by pressing the trash bin icon.
+* Allows applying tags to a selection of items by pressing the tag button (interfaced through ItemList).
+
+### Collaborators
+* ItemList
+* DatabaseManager
+* TagsList
 
 # TAGS
 
@@ -158,3 +169,17 @@
 * AddTags
 * Item
 
+# DATABASE
+
+## DatabaseManager
+
+### Responsibilities
+* Establish a connection to firestore using the users unique Google id (as a key to access document).
+* Maintain item, tag, make objects from the firestore document.
+* Add, modify, delete items in firestore.
+* Add, modify, delete 'tags' in firestore (including propagating these changes to relevant items).
+* Add, modify, delete 'makes' in firestore (including propagating these changes to relevant items).
+
+### Collaborators
+* ItemList
+* TagsList
