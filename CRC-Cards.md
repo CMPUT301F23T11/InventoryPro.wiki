@@ -8,6 +8,7 @@
 * Maintains a list of tags associated with an item
 * Validates values for all item fields
 * Calling the database manager to update
+* Checks if an item is associated with a particular tag
 
 ### Collaborators
 * ItemList
@@ -15,6 +16,8 @@
 * ViewItemFragment
 * DatabaseManager
 * ScanFragment
+* TagList
+* Tag
 
 
 ## ItemList
@@ -26,6 +29,7 @@
 * Allows filtering according to a specified date range, description keywords, specific makes, and specific tags
 * Given a barcode, find the associated item if it exists
 * Calculates the total value of all items in the list
+* Given a tag, finds all the items that are associated to the tag
 
 ### Collaborators
 * Item
@@ -33,3 +37,25 @@
 * SortingFragment
 * FilterFragment
 * ScanFragment
+* Tag
+* TagList
+
+# TAGS
+
+## Tag
+
+### Responsibilities
+* Knows the name of the particular tag
+* Maintains a list of items that are associated to the particular tag
+* Calling the database manager to update
+
+### Collaborators
+* TagList
+* ItemList
+* AddTagFragment
+* Database Manager
+
+## TagList
+
+### Responsibilities
+* Calling the database manager 
