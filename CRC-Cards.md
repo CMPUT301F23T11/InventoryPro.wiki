@@ -42,7 +42,7 @@
 * Tag
 * AddTags
 
-## AddItemFragment
+## AddItem
 
 ### Responsibilities
 * Takes user input for name, value, date, make, model, description and comment of a particular item.
@@ -74,18 +74,6 @@
 * TagList
 * AddTags
 * DatabaseManager
-
-## MultiselectFragment
-
-### Responsibilities
-* Keep track of the subset of items from the item list which the user has selected.
-* Allows deletion of a selection of items by pressing the trash bin icon.
-* Allows applying tags to a selection of items by pressing the tag button (interfaced through ItemList).
-
-### Collaborators
-* ItemList
-* DatabaseManager
-* TagsList
 
 # TAGS
 
@@ -183,3 +171,17 @@
 ### Collaborators
 * ItemList
 * TagsList
+
+# Google Authentication
+
+## SignInActivity
+
+### Responsibilities
+* Allows user to automatically sign in to the app using their google account.
+* Creates a unique user ID when a user signs in for the first time.
+* User will not have to sign in again after the first time.
+* After signing in, the user's listview of items appears.
+
+### Collaborators
+* UserPreferences
+* MainActivity
