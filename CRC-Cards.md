@@ -231,3 +231,18 @@
 ### Collaborators
 * UserPreferences
 * MainActivity
+
+## UserPreferences
+* Stores user preferences for the whole application lifestyle
+
+## Collaborators
+* DatabaseManager
+* SignInActivity
+
+# Main
+
+## MainActivity
+
+### Responsibilities
+
+### Collaborators
