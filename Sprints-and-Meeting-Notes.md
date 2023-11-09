@@ -1,10 +1,56 @@
 # Sprint 1 (10/24/2023 - 10/30/2023)
 
-**Attendance:** everyone present
+**Attendance:** everyone present (lost a team member due to dropping)
 
-**Goals**: 
-* Highest risk with the most interdependencies is main screen and associated objects like ItemList and DatabaseManager (Issue 7, Issue 1). Decided to get Firebase connectivity in early.
+**Next Goals**: 
+* Highest risk with the most interdependencies is main screen and associated objects like ItemList and DatabaseManager (Issue 7, Issue 1, Issue 5, Issue 4). Decided to get Firebase connectivity in early.
 * Additionally do the list total since it can naturally be completed with these (Issue 8).
+* Update UML diagram.
 
 **General:**
 * Due to schedules, half the team will work Thursday on creating the primitive objects and main screen, the other half will finish off with the add item functionality working by Monday.
+
+
+# Sprint 2 (10/31/2023 - 11/06/2023)
+
+**Attendance:** everyone present
+
+**Review:**
+* Completed the main screen as intended along with the firebase connectivity and list total (Issues 7, 8, 1).
+* Partially completed deletion (Issue 5), partially completed editing and viewing items indivisually (Issues 3, 4) needs to be completed by midweek (deemed to be due to midterm season and unavailability of majority of team).
+* UML diagram was not started due to insufficient time. Instead we completed the UML diagram during the meeting.
+
+**Next Goals**: 
+* Filtering (Issues 18, 17, 15, 14)
+* Sorting (Issues 12, 19)
+* Google authentication (Issue 2)
+* Comment code for Javadocs, update UML diagram.
+
+**General:**
+* Items incomplete from the previous week need to be completed by midweek.
+* New user stories are due before the next meeting November 7th).
+*
+
+# Sprint 3 (11/07/2023 - 11/10/2023)
+
+**Attendance:** everyone present
+
+**Review:**
+* Issues 7, 8, 1, 5 - relating to the viewing and operations on objects fully completed.
+* Issues 3, 4 - viewing and editing items still in progress (due to midterms/assignments). However, functionally largely completed. Anticipate completion by the end of the next day.
+* Issues 18, 17 - filtering by tags, filtering by make incomplete. Retrospectively they required too much prerequisite functionality to be done in 1 sprint. Our UI had seperate screens for creating tags, managing them which needed to be completed before this in order to be able to complete these 2. 
+* Issues 12, 14, 15 - sorting, filtering by date, filtering by keywords fully complete.
+* Issue 2 - Google authentication and username, fully complete.
+
+**Next Goals**: 
+* On track to complete 50% (11/22) of the user stories.
+* Add toast messages to incomplete features.
+* Improve certain UI issues as requested by client.
+* Implement feature requested by the client; sorting and filtering chips to quickly adjust sorting and filtering behaviour.
+* Each group member is paired up and tasked with assembling/updating particular documentations required for submission.
+
+**General:**
+* Greatly overscoped this sprint. Didn't carefully enough consider what prerequisite functionality was required for particular user stories. Luckily, we are still on track to complete 50% of the user stories regardless.
+
+**Presubmission Update**:
+* Completed functionality required for the submission as well as 11/22 of the user stories.
