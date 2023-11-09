@@ -238,11 +238,3 @@
 ## Collaborators
 * DatabaseManager
 * SignInActivity
-
-# Main
-
-## MainActivity
-
-### Responsibilities
-
-### Collaborators
