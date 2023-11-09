@@ -42,6 +42,17 @@
 * Tag
 * AddTags
 
+## ItemArrayAdapter
+
+### Responsibilities
+* Adapting a list of Item objects to the View items that will be displayed in the ListView
+* Inflates the layout for each item and sets the appropriate data (name, checkbox state, value, date, make, model, serial number, etc.)
+* Handles user interaction, specifically in the case of clicking on the checkboxes associated with each item.
+
+### Collaborators
+* Item
+* ItemList
+
 ## AddItem
 
 ### Responsibilities
@@ -128,6 +139,21 @@
 
 # SORTING/FILTERING
 
+## SortFilterDialogFragment
+
+### Responsibilities
+* Creates and Displays a custom dialog fragment that allows the user to choose options for sorting and filtering items.
+* Allows user to switch between sorting and filtering options within this same dialog.
+* Handles applying filtering/sorting settings.
+* Handles clearing filtering/sorting settings.
+* Handles closing the dialog
+
+### Collaborators
+* SortFragment
+* FilterFragment
+* Item
+* ItemList
+
 ## SortFragment
 
 ### Responsibilities
@@ -142,6 +168,7 @@
 * ItemList
 * AddTags
 * Item
+* SortFilterDialogFragment
 
 ## FilterFragment
 
@@ -156,6 +183,25 @@
 * ItemList
 * AddTags
 * Item
+* SortFilterDialogFragment
+
+## SortSettings
+
+### Responsibilities
+* Setting and Getting Sorting Criteria
+
+### Collaborators
+* SortFragment
+
+## FilterSettings
+
+### Responsibilities
+* Setting and Getting Filtering Criteria
+* Checks if an item satisfies the filtering criteria.
+
+### Collaborators
+* Item
+* FilterFragment
 
 # DATABASE
 
