@@ -54,3 +54,4 @@
 
 **Presubmission Update**:
 * Completed functionality required for the submission as well as 11/22 of the user stories.
+* Server functionality fully implimented. Including good standard for the UI. Overall, we completed most of the riskiest functionality first and have a good foundation to complete the rest of the project on.
