@@ -1,5 +1,7 @@
 ### Storyboard Screen Descriptions/Mockup
-![UI mockup](https://github.com/CMPUT301F23T11/InventoryPro/assets/63822718/4ea8e6ab-bbf2-4060-afe1-28ef3f5b929f)
+![UI mockup](https://github.com/CMPUT301F23T11/InventoryPro/assets/63822718/d1a3d3d2-6228-467a-ac6b-3843a4c05b64)
+
 
 ### StoryBoard Screens
-![Storyboard](https://github.com/CMPUT301F23T11/InventoryPro/assets/63822718/484454ff-aee7-4fb3-a421-a0797889c322)
+![Storyboard](https://github.com/CMPUT301F23T11/InventoryPro/assets/63822718/475ee931-e1c6-4f1a-9145-de253943f461)
+
