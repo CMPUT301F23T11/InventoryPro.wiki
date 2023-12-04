@@ -55,3 +55,42 @@
 **Presubmission Update**:
 * Completed functionality required for the submission as well as 11/22 of the user stories.
 * Server functionality fully implimented. Including good standard for the UI. Overall, we completed most of the riskiest functionality first and have a good foundation to complete the rest of the project on.
+
+# Sprint 4 (11/21/2023 - 11/27/2023)
+
+**Attendance:** everyone present
+
+**Review:**
+* Completed midpoint of application
+
+**Next Goals**: 
+* User created tags, viewing tags (Issues 20, 22, 21)
+* Filter by make (Issue 17)
+* Adding/deleting images to items (Issues 11, 16, 13)
+* Scanning barcodes (Issues 10, 6)
+* Generalizing the database so that it can synchronize tags as well as items.
+
+**General:**
+* New user stories are due before the next meeting (28th).
+
+# Sprint 5 (11/28/2023 - 12/03/2023)
+
+**Attendance:** everyone present
+
+**Review:**
+* Completed all functionalities related tags (Issues 20-22).
+* Filter by make completed (Issue 17).
+* Adding images to items are working. URIs are obtained from the gallery/camera requests and displayed. They still need to be stored in firebase. (Issues 11, 16, 13).
+* Refactored ItemList/TagList to be based on SynchronizedList<T>
+
+**Next Goals**: 
+* Using Firebase Storage for storing images (related to Issues 11, 13, 16).
+* Fixing minor bug in scanning barcodes on certain phones (Issues 11, 13).
+* Sort by tags, filter by tags (Issue 18, 19).
+
+**General:**
+* Project is due the coming Monday (4th).
+
+**Pre-submission Update:**
+* All stories completed including testing, and updated documentation.
+* Added app icon for additional polish.
