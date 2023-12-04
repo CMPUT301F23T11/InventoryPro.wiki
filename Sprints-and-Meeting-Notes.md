@@ -61,14 +61,14 @@
 **Attendance:** everyone present
 
 **Review:**
-* Completed midpoint of application
+* Completed midpoint of application, aiming to finish the rest.
 
 **Next Goals**: 
 * User created tags, viewing tags (Issues 20, 22, 21)
 * Filter by make (Issue 17)
-* Adding/deleting images to items (Issues 11, 16, 13)
+* Adding/deleting images to items - but no database connectivity just yet (Issues 11, 16, 13)
 * Scanning barcodes (Issues 10, 6)
-* Generalizing the database so that it can synchronize tags as well as items.
+* Generalizing the database so that it can synchronize tags as well as items (rather than duplicating a lot of code from the ItemList, trying to use inheritance more).
 
 **General:**
 * New user stories are due before the next meeting (28th).
@@ -81,12 +81,14 @@
 * Completed all functionalities related tags (Issues 20-22).
 * Filter by make completed (Issue 17).
 * Adding images to items are working. URIs are obtained from the gallery/camera requests and displayed. They still need to be stored in firebase. (Issues 11, 16, 13).
-* Refactored ItemList/TagList to be based on SynchronizedList<T>
+* Refactored ItemList/TagList to be based on SynchronizedList<T>. This change in architecture makes it much much easier to add additional synchronize lists/updating data from the database.
+* Also noticed that in certain conditions Android can kill your activity, creating a problem since certain things which were supposed to be initialized are no longer. Fixed by forcing the app to restart if it detects null references.
 
 **Next Goals**: 
 * Using Firebase Storage for storing images (related to Issues 11, 13, 16).
 * Fixing minor bug in scanning barcodes on certain phones (Issues 11, 13).
 * Sort by tags, filter by tags (Issue 18, 19).
+* Update all the required documentation.
 
 **General:**
 * Project is due the coming Monday (4th).
